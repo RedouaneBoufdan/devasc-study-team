@@ -1,0 +1,6 @@
+
+
+I am on my way to passing the Netacad DEVASC exam
+>>>>>>> test
+I am beginning to understand Git!
+This text was addes originally while in the feature branch
